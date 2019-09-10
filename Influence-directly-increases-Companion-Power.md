@@ -1,0 +1,12 @@
+A long time ago, inside a galaxy far, far, we first heard mention of a different Star Wars MMO placed in the popular Knights in the Old Republic era. Star Wars: The Old Republic, BioWare named it, and we've waited patiently impatiently through months a lot of hope and hype, fanboys and haters, and at least eight million articles in regards to the fourth pillar of story.<br />
+<br />
+This week, The Old Republic will be the new hotness, plus the Massively staffers are at that time with you, champing in the bit to penetrate the head start already! But suppose you're not an authority on Star Wars lore or TOR's gameplay? What in case you don't know the very first thing about purple lightsabers, astromechs, and also the Kessel Run with <a href="https://www.gamereasy.com/">cheap swtor credits</a>? What if you simply can't decide which class to experiment with?<br />
+<br />
+Influence directly increases Companion Power<br />
+Influence style of works like “relationship XP” with the Companion. As you build Influence using a Companion,your Influence rank increase. Every time a Companion’s Influence ranks up, that Companion gains a scaling bonus to Presence which increases Companion damage, healing, and health and also bonuses to crew skill time efficiency and critical rate.<br />
+<br />
+Some of your respective other keys with your keyboard will trigger different windows and menus. If you ever open a window you don’t wish to, just press your Escape key at the top left of one's keyboard.<br />
+<br />
+Now you know the basics on the game, you’re safe to maneuver on to the first quest. Your quest tracker will show you what you need to do, and also your map will highlight where to go. To interact with objects or people amongst players, like taxis or quest givers, right click them.<br />
+<br />
+Eventually you’ll find the first enemy. The good news is they're low level enemies that can’t do an excessive amount damage too you.. so don’t be scared to jump directly in to a fight! To tell when a creature can be an enemy or perhaps a friend, visit the using your left mouse. If their name occurs in red, they’re an enemy! Be careful though, in case you click on them along with your right mouse and so are playing a character having a blaster, you’ll use a comat capacity to attack them.
